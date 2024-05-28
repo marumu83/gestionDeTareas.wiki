@@ -128,18 +128,18 @@ Se encuentran las configuraciones necesarias para el correcto funcionamiento del
 El microservicio de usuarios service permite las gestiones de guardado, leído, modificación y borrado de usuarios del sistema, además se encarga de la validación de datos para el logeado en la plataforma mediante la creación de un token jwt.
 
 
-Componentes:
+**Componentes**:
 	
-Modelo:
+**Modelo**:
 
 Perteneciente a la capa de persistencia, representa los datos necesarios para el registro de un nuevo usuario, mapeando los datos en la base de datos, validando que tanto el nombre de usuario como el email sean únicos, implementa la interfaz UsersDetail para el correcto manejo del mismo a la hora de hacer el login.
 	
-	Repositorio:
+	**Repositorio**:
 
 Repositorio de la clase usuario que implementa JpaRepository que proporciona métodos automáticos para diversas operaciones sobre la base de datos
 
 
-	Servicios:
+	**Servicios**:
 
 Consta de una interfaz que crea los métodos necesarios para la gestión de los usuarios y un servicio implementado que desarrolla dichos métodos y donde se aplica la lógica de negocio necesaria para el crud.
 
@@ -147,13 +147,13 @@ La capa de servicios tiene un mapeador automático que crea una instancia de la 
 
 En la capa de servicios se encuentra también la clase AuthenticationService, recibe la request desde el controlador y se encarga de gestionar la autenticación y devolver el jwt token, que a su vez será generado desde la clase Jwtservice, previa generación
 
-	Controller
+	**Controller**
 
 Controlador que da respuesta a las peticiones http que se reciban, tanto para la gestión de usuarios como para el login del mismo recibiendo el usuario y contraseña y en caso de ser correctos devolviendo el token generado.
 
 La capa controller maneja objetos DTO (Data Transfer Object), para el correcto mapeado entre DTO y BO se crean clases para el mapeo automatizado a demanda.
 
-	Config
+	**Config**
 
 La clase JwtAuthenticationFilter se encarga de extraer el token de la cabecera de la petición y se establece el contexto de seguridad en base al usuario extraido.
 
