@@ -74,7 +74,7 @@ Por último, en los `package-lock.json` se definen todas las dependencias que co
 
 ***
 
-### -Api-Gateway
+## -Api-Gateway
 
 * Componente: api-gateway
 * Descripción: es el encargado de redistribuir las peticiones directamente a los microservicios convenientes.
@@ -86,11 +86,11 @@ Por último, en los `package-lock.json` se definen todas las dependencias que co
   * `Spring Boot Starter Test`
   * `Spring Cloud Starter Netflix Eureka Client`
 
-### Mysql
+## -Mysql
 
 Microservicio que requiere de un servidor Mysql 5, crea una base de datos llamada tareasdb para la persistencia de los datos generados desde la aplicación.
 
-###  Usuarios Service
+##  -Usuarios Service
 
 * Componente: usuarios-service
 * Descripción: Microservicio con doble propósito, la gestión del crud de usuarios y el login en la aplicación.
@@ -123,14 +123,14 @@ Clase main que se encarga de inicializar el microservicio.
 
 Se encuentran las configuraciones necesarias para el correcto funcionamiento del microservicio, indica el puerto por el que escuchará las peticiones, los datos de configuración de la base de datos, la clave secreta para la generación de los jwt tokens y la url para el registro en el servidor eureka netflix.
 
-### Funcionamiento del microservicio
+## Funcionamiento del microservicio
 
 El microservicio de usuarios service permite las gestiones de guardado, leído, modificación y borrado de usuarios del sistema, además se encarga de la validación de datos para el logeado en la plataforma mediante la creación de un token jwt.
 
 
-**Componentes**:
+Componentes:
 	
-**Modelo**:
+Modelo:
 
 Perteneciente a la capa de persistencia, representa los datos necesarios para el registro de un nuevo usuario, mapeando los datos en la base de datos, validando que tanto el nombre de usuario como el email sean únicos, implementa la interfaz UsersDetail para el correcto manejo del mismo a la hora de hacer el login.
 	
@@ -163,3 +163,5 @@ HttpSecutiryConfig establece el nivel de seguridad para los entry point de la ca
 
 Alberga también una clase que devuelve un objeto de la clase modelmapper para el mapeado automático de los distintos objetos de datos entre clases.
 
+
+###
