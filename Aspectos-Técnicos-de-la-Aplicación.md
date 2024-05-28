@@ -134,7 +134,7 @@ El microservicio de usuarios service permite las gestiones de guardado, leído, 
 
 Perteneciente a la capa de persistencia, representa los datos necesarios para el registro de un nuevo usuario, mapeando los datos en la base de datos, validando que tanto el nombre de usuario como el email sean únicos, implementa la interfaz UsersDetail para el correcto manejo del mismo a la hora de hacer el login.
 	
-	**Repositorio**:
+	**Repositorio:**
 
 Repositorio de la clase usuario que implementa JpaRepository que proporciona métodos automáticos para diversas operaciones sobre la base de datos
 
