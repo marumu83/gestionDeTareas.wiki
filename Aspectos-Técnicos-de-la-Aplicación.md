@@ -269,7 +269,7 @@ Navegador web: Se requiere navegador web para el acceso a la url del proyecto.
 Docker: la versión mas actual de docker desktop para poder ejecutar los contenedores de los servicios.
 
 
-- Despliegue en local
+### Despliegue en local
 
 En la raiz de cada microservicio se encuentra un archivo dokerfile que tiene la configuración necesaria para crear una imagen y lanzarlo en un contenedor docker el archivo tiene la siguiente estructura:
 
@@ -281,7 +281,7 @@ En la raiz de cada microservicio se encuentra un archivo dokerfile que tiene la 
 
 desde la terminal, habiéndose ubicado en cada uno de los directorios raíz de cada microservicio, hay que ejecutar `docker build -t {nombre de la imagen} .` de esta manera se crean las imágenes en local, el siguiente paso es ejecutarlas desde un dockercompose.
 
-# Docker-Compose
+## Docker-Compose
 
 
 `version: '4'` Indica la versión de docker compose que va a utilizar,
