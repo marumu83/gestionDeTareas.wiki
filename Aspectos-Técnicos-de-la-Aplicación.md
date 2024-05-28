@@ -262,11 +262,11 @@ Se encuentran las configuraciones necesarias para el correcto funcionamiento del
 
 
 - Requisitos del Sistema
-Java: Se requiere Java 17 o superior.
-Maven: Se requiere Apache Maven 3.9.6 o superior para la gestión de dependencias y la compilación del proyecto.
-MySQL: Se necesita un servidor de base de datos MySQL para el almacenamiento de datos, pudiendo ser en local o en remoto según configuración.
-Navegador web: Se requiere navegador web para el acceso a la url del proyecto.
-Docker: la versión mas actual de docker desktop para poder ejecutar los contenedores de los servicios.
+*Java: Se requiere Java 17 o superior.
+*Maven: Se requiere Apache Maven 3.9.6 o superior para la gestión de dependencias y la compilación del proyecto.
+*MySQL: Se necesita un servidor de base de datos MySQL para el almacenamiento de datos, pudiendo ser en local o en remoto según configuración.
+*Navegador web: Se requiere navegador web para el acceso a la url del proyecto.
+*Docker: la versión mas actual de docker desktop para poder ejecutar los contenedores de los servicios.
 
 
 ### Despliegue en local
