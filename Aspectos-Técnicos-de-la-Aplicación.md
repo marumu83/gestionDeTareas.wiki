@@ -16,5 +16,8 @@
   * Dotenv v.16.4.5
   * Express v.4.19.2
   * Pug v.3.0.2
-> ajjajajajaa
+
+** > Configuración de node_modules**
+
+
 
