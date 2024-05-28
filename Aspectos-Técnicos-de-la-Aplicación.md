@@ -235,7 +235,7 @@ La capa controller maneja objetos DTO (Data Transfer Object), para el correcto m
 Consta de una única clase que devuelve un objeto de la clase modelmapper para el mapeado automático de los distintos objetos de datos entre capas
 
 
-###   Discovery service
+###  -Discovery service
 
 * Componente: discovery-server
 * Descripción:
