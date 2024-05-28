@@ -94,7 +94,6 @@ Microservicio que requiere de un servidor Mysql 5, crea una base de datos llamad
 
 * Componente: usuarios-service
 * Descripción: Microservicio con doble propósito, la gestión del crud de usuarios y el login en la aplicación.
-
 * Dependencias:
 
   * `Spring boot starter data jpa.`
@@ -164,4 +163,20 @@ HttpSecutiryConfig establece el nivel de seguridad para los entry point de la ca
 Alberga también una clase que devuelve un objeto de la clase modelmapper para el mapeado automático de los distintos objetos de datos entre clases.
 
 
-###
+## Tareas Microservice
+
+* Componente: tareas-service
+* Descripción: Microservicio encargado de gestionar el crud de la entidad tareas
+* Dependencias:
+
+  * `Spring boot starter data jpa.`
+  * `Spring cloud starter netflix eureka client`
+  * `Spring boot starter web`
+  * `Jakarta validation api`
+  * `Spring boot configuration processor`
+  * `Lombok`
+  * `ModelMapper`
+  * `H2 (base de datos en memoria para pruebas)`
+  * `Spring boot devtools`
+  * `Mysql conector j`
+
