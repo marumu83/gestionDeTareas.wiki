@@ -29,14 +29,21 @@ También contiene la carpeta [css](https://github.com/marumu83/gestionDeTareas/t
 
 Aparte tiene también la página por defecto de error 404 en caso de que no se encuentre la ruta especificada en el buscador y la página de registro y login junto con los enlaces a los enrutadores de los endpoints del proyecto en ´Spring Boot´.
 
+<img width="940" alt="register" src="https://github.com/marumu83/gestionDeTareas/assets/168754656/3fa45f51-55f7-482e-b846-90d6b072547b">
+
+<img width="938" alt="login" src="https://github.com/marumu83/gestionDeTareas/assets/168754656/0b5ac4e5-2f06-4ffb-b383-a3a83e2700ad">
+
 **Configuración de src**
 
 Dentro de esta carpeta [src](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/src) se encuentran las [views](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/src/views) con todas las plantillas de `Pug` referidas a las tareas.
 
 1. `(actualiza.pug)` Para el modificado de las tareas.
+
 <img width="340" alt="modificación" src="https://github.com/marumu83/gestionDeTareas/assets/168754656/d9e8be13-ebbf-472c-9899-bf01c4376bd9">
 
 2. `(lista.pug)` Para el listado y creación de las tareas.
+
+<img width="940" alt="crear-tarea" src="https://github.com/marumu83/gestionDeTareas/assets/168754656/bc5c5ac1-a78f-42c8-9ffd-65422203eaec">
 
 3. `(listausers.pug)` Para el listado de usuarios creados.
 
