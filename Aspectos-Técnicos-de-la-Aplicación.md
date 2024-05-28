@@ -114,15 +114,15 @@ Microservicio que requiere de un servidor Mysql 5, crea una base de datos llamad
   * `Mysql conector j`
 
 
-### UsuariosServiceApplication
+###     UsuariosServiceApplication
 
 Clase main que se encarga de inicializar el microservicio.
 
-### Application.properties
+###     Application.properties
 
 Se encuentran las configuraciones necesarias para el correcto funcionamiento del microservicio, indica el puerto por el que escuchará las peticiones, los datos de configuración de la base de datos, la clave secreta para la generación de los jwt tokens y la url para el registro en el servidor eureka netflix.
 
-## Funcionamiento del microservicio
+##     Funcionamiento del microservicio
 
 El microservicio de usuarios service permite las gestiones de guardado, leído, modificación y borrado de usuarios del sistema, además se encarga de la validación de datos para el logeado en la plataforma mediante la creación de un token jwt.
 
@@ -180,3 +180,40 @@ Alberga también una clase que devuelve un objeto de la clase modelmapper para e
   * `Spring boot devtools`
   * `Mysql conector j`
 
+##     TareasServiceApplication
+
+Clase main que se encarga de inicializar el microservicio.
+
+##     Application.properties
+
+Se encuentran las configuraciones necesarias para el correcto funcionamiento del microservicio, indica el puerto por el que escuchará las peticiones, los datos de configuración de la base de datos  y la url para el registro en el servidor eureka netflix
+
+
+##     Funcionamiento del microservicio
+
+El microservicio gestionará las peticiones para la creación, modificación, borrado y lectura de las tareas, recibiendo las peticiones desde los entrypoint en la capa de controlador y dando correcta respuesta a las mismas, se encuentra dividido en tres capas.
+
+	Modelo
+
+Perteneciente a la capa de persistencia, representa los datos necesarios para el guardado de una nueva tarea en la base de datos. 
+
+	Repositorio
+
+También en la capa de persistencia, implementa la interfaz JpaRepository proporcionando los métodos automáticos para las operaciones necesarias sobre la base de datos
+
+	Servicios
+
+Con un tareaservicio que define los métodos necesarios para la gestión de las operaciones de negocio en la capa de servicios, y una clase tareaserviciosimplque desarrolla dichos métodos aplicando toda la lógica necesaria.
+
+La capa de servicios tiene un mapeador automático que crea una instancia de la clase modelmapper convirtiendo el BO (Business Object) a objeto modelo y viceversa que serán utilizados a demanda en los metodos de tareaserviciosimpl.
+
+	Controller
+
+Clase controlador que dará respuesta a las peticiones http recibidas en los entrypoint habilitados para la gestión de tareas tales como listado, creación, borrado y modificado.
+
+
+La capa controller maneja objetos DTO (Data Transfer Object), para el correcto mapeado entre DTO y BO se crean clases para el mapeo automatizado a demanda.
+
+	Config
+
+Consta de una única clase que devuelve un objeto de la clase modelmapper para el mapeado automático de los distintos objetos de datos entre capas
