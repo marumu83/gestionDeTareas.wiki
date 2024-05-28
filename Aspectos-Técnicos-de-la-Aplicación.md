@@ -102,11 +102,11 @@ Ya habiéndole indicado a api-gateway los enrutados, una vez en ejecución los m
 Se crea un archivo `Dockerfile` para el posterior procesado por el `docker-compose.yml`, pero para ello antes se hace `mvn clean` y `mvn install` para que se cree el archivo `api-gateway-0.0.1-SNAPSHOT.jar`, necesario para poder subir el micro a local.
 No necesita nada más que configurar el `pom.xml` para que se reconozca como hijo del servicio padre que es el proyecto en sí.
 
-### -Mysql
+### Mysql
 
 Microservicio que requiere de un servidor Mysql 5, crea una base de datos llamada tareasdb para la persistencia de los datos generados desde la aplicación.
 
-### -Usuarios Service
+### Usuarios Service
 
 * Componente: usuarios-service
 * Descripción: Microservicio con doble propósito, la gestión del crud de usuarios y el login en la aplicación.
@@ -179,7 +179,7 @@ HttpSecutiryConfig establece el nivel de seguridad para los entry point de la ca
 Alberga también una clase que devuelve un objeto de la clase modelmapper para el mapeado automático de los distintos objetos de datos entre clases.
 
 
-### -Tareas Microservice
+### Tareas Microservice
 
 * Componente: tareas-service
 * Descripción: Microservicio encargado de gestionar el crud de la entidad tareas
@@ -235,7 +235,7 @@ La capa controller maneja objetos DTO (Data Transfer Object), para el correcto m
 Consta de una única clase que devuelve un objeto de la clase modelmapper para el mapeado automático de los distintos objetos de datos entre capas
 
 
-###  -Discovery service
+###  Discovery service
 
 * Componente: discovery-server
 * Descripción:
@@ -311,7 +311,7 @@ Esta estructura se repite por cada uno de los servicios creados
 
 Desde la terminal, habiéndose ubicado en la raíz del proyecto completo, se ejecuta: `docker compose up -d` desde ese momento dependiendo de la maquina en la que se ejecute, habrá que esperar un determinado tiempo para que todo esté activo.
 
-###  - Requisitos del Sistema
+##  - Requisitos del Sistema
 
 * Java: Se requiere Java 17 o superior.
 * Maven: Se requiere Apache Maven 3.9.6 o superior para la compilación del proyecto.
