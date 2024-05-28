@@ -102,9 +102,13 @@ Ya habiéndole indicado a api-gateway los enrutados, una vez en ejecución los m
 Se crea un archivo `Dockerfile` para el posterior procesado por el `docker-compose.yml`, pero para ello antes se hace `mvn clean` y `mvn install` para que se cree el archivo `api-gateway-0.0.1-SNAPSHOT.jar`, necesario para poder subir el micro a local.
 No necesita nada más que configurar el `pom.xml` para que se reconozca como hijo del servicio padre que es el proyecto en sí.
 
+***
+
 ### Mysql
 
 Microservicio que requiere de un servidor Mysql 5, crea una base de datos llamada tareasdb para la persistencia de los datos generados desde la aplicación.
+
+***
 
 ### Usuarios Service
 
@@ -178,6 +182,7 @@ HttpSecutiryConfig establece el nivel de seguridad para los entry point de la ca
 
 Alberga también una clase que devuelve un objeto de la clase modelmapper para el mapeado automático de los distintos objetos de datos entre clases.
 
+***
 
 ### Tareas Microservice
 
@@ -257,12 +262,7 @@ Se encuentran las configuraciones necesarias para el correcto funcionamiento del
   * `Lombok`
   * `Spring boot devtools`
 
-
-
-
-
-
-
+<img width="930" alt="eureka" src="https://github.com/marumu83/gestionDeTareas/assets/168754656/aa3395d2-b572-42dd-ac67-7225950a1127">
 
 ### Despliegue en local
 
