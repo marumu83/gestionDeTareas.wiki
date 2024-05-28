@@ -251,10 +251,8 @@ Clase main que se encarga de inicializar el microservicio, tiene la a anotación
 Se encuentran las configuraciones necesarias para el correcto funcionamiento del microservicio, indica el puerto por el que escuchará las peticiones.
 
 * Dependencias:
-
-
-* `Spring cloud starter netflix eureka server`
-* `Spring boot security core`
-* `Spring boot configuration processor`
-* `Lombok`
-* `Spring boot devtools`
+  * `Spring cloud starter netflix eureka server`
+  * `Spring boot security core`
+  * `Spring boot configuration processor`
+  * `Lombok`
+  * `Spring boot devtools`
