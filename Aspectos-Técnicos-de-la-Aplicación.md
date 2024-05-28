@@ -86,9 +86,6 @@ Por último, en los `package-lock.json` se definen todas las dependencias que co
   * `Project Lombok`
   * `Spring Boot Starter Test`
   * `Spring Cloud Starter Netflix Eureka Client`
-  * `Jjwt Api`
-  * `Jjwt Impl`
-  * `Jjwt Jackson`
 
 
 **Configuración de `application.properties`**
