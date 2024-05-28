@@ -266,6 +266,7 @@ Java: Se requiere Java 17 o superior.
 Maven: Se requiere Apache Maven 3.9.6 o superior para la gestión de dependencias y la compilación del proyecto.
 MySQL: Se necesita un servidor de base de datos MySQL para el almacenamiento de datos, pudiendo ser en local o en remoto según configuración.
 Navegador web: Se requiere navegador web para el acceso a la url del proyecto.
+Docker: la versión mas actual de docker desktop para poder ejecutar los contenedores de los servicios.
 
 
 - Despliegue en local
@@ -283,17 +284,32 @@ desde la terminal, habiéndose ubicado en cada uno de los directorios raíz de c
 ## Docker-Compose
 
 
-`version: '4'`
-`services:`
-  `discovery-server:`
-    `container_name: discovery-server`
-    `build: ./discovery-server`
-    `image: discovery-server`
-    `ports:
-      - 8761:8761`
-    `networks:
-      - generics`
+`version: '4'` Indica la versión de docker compose que va a utilizar,
+
+`services:` indica donde empiezan a listarse las imágenes y contenedores que se van a ejecutar
+
+  `discovery-server:` Nombre el servicio
+
+    `container_name: discovery-server` nombre del contenedor
+
+    `build: ./discovery-server` punto desde el que puede hacer el montaje de la imagen
+
+    `image: discovery-server` imagen que tomará o construirá
+
+    `ports: 
+      - 8761:8761` mapeo de puertos
+
+   ` depends_on:
+      - ` indica que dicho servicio no puede ser lanzado hasta que el servicio que aparece en este campo, esté activdo
+    `networks: 
+      - generics` red en la que interconectará los diferentes contenedores
+
 `networks:
   generics:
-    driver: bridge`
- 
+    driver: bridge` definición del tipo de red y su nombre
+
+Esta estructura se repite por cada uno de los servicios creados
+
+### Ejecución de docker compose
+
+Desde la terminal, habiéndose ubicado en la raíz del proyecto completo, se ejecuta: `docker compose up -d` desde ese momento dependiendo de la maquina en la que se ejecute, habrá que esperar un determinado tiempo para que todo esté activo.
