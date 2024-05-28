@@ -233,3 +233,25 @@ La capa controller maneja objetos DTO (Data Transfer Object), para el correcto m
 	Config
 
 Consta de una única clase que devuelve un objeto de la clase modelmapper para el mapeado automático de los distintos objetos de datos entre capas
+
+
+###   Discovery service
+
+Microservicio con el propósito de descubrimiento y registro de microservicios comprobando en tiempo real la disponibilidad de los mismos siendo estos los que se registran y envían periódicamente una señal de su estado.
+
+## DiscoveryServerApplication
+
+Clase main que se encarga de inicializar el microservicio, tiene la a anotación @EnableEurekaServer que indica que será el servidor donde se registrarán el resto de los microservicios
+
+## Application.properties /  application.yml
+
+Se encuentran las configuraciones necesarias para el correcto funcionamiento del microservicio, indica el puerto por el que escuchará las peticiones.
+
+## Dependencias:
+
+
+* `Spring cloud starter netflix eureka server`
+  * `Spring boot security core`
+  * `Spring boot configuration processor`
+  * `Lombok`
+  * `Spring boot devtools`
