@@ -281,7 +281,7 @@ En la raiz de cada microservicio se encuentra un archivo dokerfile que tiene la 
 
 desde la terminal, habiéndose ubicado en cada uno de los directorios raíz de cada microservicio, hay que ejecutar `docker build -t {nombre de la imagen} .` de esta manera se crean las imágenes en local, el siguiente paso es ejecutarlas desde un dockercompose.
 
-## Docker-Compose
+# Docker-Compose
 
 
 `version: '4'` Indica la versión de docker compose que va a utilizar,
@@ -290,17 +290,17 @@ desde la terminal, habiéndose ubicado en cada uno de los directorios raíz de c
 
   `discovery-server:` Nombre el servicio
 
-    `container_name: discovery-server` nombre del contenedor
+   `container_name: discovery-server` nombre del contenedor
 
-    `build: ./discovery-server` punto desde el que puede hacer el montaje de la imagen
+   `build: ./discovery-server` punto desde el que puede hacer el montaje de la imagen
 
-    `image: discovery-server` imagen que tomará o construirá
+   `image: discovery-server` imagen que tomará o construirá
 
-    `ports: 
+   `ports: 
       - 8761:8761` mapeo de puertos
 
    ` depends_on:
-      - ` indica que dicho servicio no puede ser lanzado hasta que el servicio que aparece en este campo, esté activdo
+      - ` indica que dicho servicio no puede ser lanzado hasta que el servicio que aparece en este campo, esté activo
     `networks: 
       - generics` red en la que interconectará los diferentes contenedores
 
@@ -310,6 +310,6 @@ desde la terminal, habiéndose ubicado en cada uno de los directorios raíz de c
 
 Esta estructura se repite por cada uno de los servicios creados
 
-### Ejecución de docker compose
+## Ejecución de docker compose
 
 Desde la terminal, habiéndose ubicado en la raíz del proyecto completo, se ejecuta: `docker compose up -d` desde ese momento dependiendo de la maquina en la que se ejecute, habrá que esperar un determinado tiempo para que todo esté activo.
