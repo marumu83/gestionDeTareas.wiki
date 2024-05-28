@@ -2,7 +2,7 @@
 
 ***
 
-## -Microservicios
+## +Microservicios
 
 ***
 
@@ -19,7 +19,7 @@
 
 **Configuración de node_modules**
 
-Como se puede ver en el enlace al archivo [Node_Modules](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/node_modules), solo aparece el archivo `.package-lock.json` con todas las dependencias del microservicio de `tareasNode`. Éste es el encargado de cuando se haga `npm install` coger todas esas dependencias e instalarlas en el proyecto.
+Como se puede ver en el enlace al archivo [node_modules](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/node_modules), solo aparece el archivo `.package-lock.json` con todas las dependencias del microservicio de `tareasNode`. Éste es el encargado de cuando se haga ```npm install``` coger todas esas dependencias e instalarlas en el proyecto.
 
 **Configuración de public**
 
@@ -34,7 +34,9 @@ Aparte tiene también la página por defecto de error 404 en caso de que no se e
 Dentro de esta carpeta [src](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/src) se encuentran las [views](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/src/views) con todas las plantillas de `Pug` referidas a las tareas.
 
 1. `(actualiza.pug)` Para el modificado de las tareas.
+
 2. `(lista.pug)` Para el listado y creación de las tareas.
+
 3. `(listausers.pug)` Para el listado de usuarios creados.
 
 Dentro de esta carpeta también encontramos el archivo `app.js` que contiene todo el código referido a la conexión del `Axios`, el middleware y las relaciones con el back de `Spring Boot`.
@@ -54,7 +56,7 @@ Los métodos utilizados son:
 
 **Configuración base del microservicio**
 
-Se define en el `.gitignore` todos aquellos archivos que no vayan a subirse al repositorio de GitHub y en él se encuentra el node_modules para que cada vez que subamos una versión no se estén copiando y subiendo para que no ocupe espacio en el [Repositorio de GitHub](https://github.com/marumu83/gestionDeTareas) ya que son demasiados.
+Se define en el `.gitignore` todos aquellos archivos que no vayan a subirse al repositorio de `GitHub` y en él se encuentra el `node_modules` para que cada vez que subamos una versión no se estén copiando y subiendo para que no ocupe espacio en el [Repositorio de GitHub](https://github.com/marumu83/gestionDeTareas) ya que son demasiados.
 
 También se define un `Dockerfile` para poder dockerizar el microservicio y que el `docker-compose.yml` del proyecto pueda reconocerlo para lanzarlo en local más tarde.
 
@@ -63,5 +65,17 @@ Por último, en los `package-lock.json` se definen todas las dependencias que co
 
 ***
 
-## 
+### -Api-Gateway
+
+* Componente: api-gateway
+* Descripción: es el encargado de redistribuir las peticiones directamente a los microservicios convenientes.
+* Dependencias:
+  * `Spring Cloud Starter Gateway`
+  * `Spring Boot DevTools`
+  * `Spring Boot Configuration Processor`
+  * `Project Lombok`
+  * `Spring Boot Starter Test`
+  * `Spring Cloud Starter Netflix Eureka Client`
+
+
 
