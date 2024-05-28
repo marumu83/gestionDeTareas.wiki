@@ -1,3 +1,4 @@
+La aplicación se desarrolla con una arquitectura de tres capas, a nivel de backend, se crea mediante Spring boot las capas de persistencia, servicios y presentación, para unir el backend con el front se hace uso de una api gateway dando así modularidad e independencia a los componentes, el front end es desarrollado en Nodejs y Html, a su vez la aplicación se divide en microservicios que son detallados a continuación. 
 # 1º-Arquitectura
 
 ***
