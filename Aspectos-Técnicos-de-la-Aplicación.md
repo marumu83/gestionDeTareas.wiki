@@ -278,6 +278,8 @@ desde la terminal, habiéndose ubicado en cada uno de los directorios raíz de c
 
 ## Docker-Compose
 
+A continuación se detalla una parte del archivo docker-compose.yml que se encuentra en la raíz del proyecto
+
 
 `version: '4'` Indica la versión de docker compose que va a utilizar,
 
