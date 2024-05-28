@@ -272,6 +272,6 @@ Navegador web: Se requiere navegador web para el acceso a la url del proyecto.
 
 En la raiz de cada microservicio se encuentra un archivo dokerfile que tiene la configuración necesaria para crear una imagen y lanzarlo en un contenedor docker el archivo tiene la siguiente estructura:
 
-`FROM openjdk:17-jdk-alpine`
-`COPY target/discovery-server-0.0.1-SNAPSHOT.jar discovery-server.jar`
-`ENTRYPOINT ["java", "-jar", "discovery-server.jar"]`
+`FROM openjdk:17-jdk-alpine` indica la imagen base que buscará en dockerhub para construir la imagen propia
+`COPY target/discovery-server-0.0.1-SNAPSHOT.jar discovery-server.jar` copia el .jar de la compilación en la raíz de la imagen.
+`ENTRYPOINT ["java", "-jar", "discovery-server.jar"]` indica el punto de entrada, y lo que tiene que ser ejecutado cuando es montada la imagen.
