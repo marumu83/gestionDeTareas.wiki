@@ -9,15 +9,59 @@
 ### -Node.js
 
 * Componente: tareasNode
-* Descripción: Se compone de todo el Front visible para el usuario y Middleware de conexión entre el Back de Spring Boot y el Front.
+* Descripción: Se compone de todo el Front visible para el usuario y Middleware de conexión entre el Back de `Spring Boot` y el Front del propio `Node.js`.
 * Dependencias:
-  * Axios v.1.6.8
-  * Bcrypt v.5.1.1
-  * Dotenv v.16.4.5
-  * Express v.4.19.2
-  * Pug v.3.0.2
+  * `Axios v.1.6.8`
+  * `Bcrypt v.5.1.1`
+  * `Dotenv v.16.4.5`
+  * `Express v.4.19.2`
+  * `Pug v.3.0.2`
 
 **Configuración de node_modules**
-[Link Text](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/node_modules)
 
+Como se puede ver en el enlace al archivo [Node_Modules](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/node_modules), solo aparece el archivo `.package-lock.json` con todas las dependencias del microservicio de `tareasNode`. Éste es el encargado de cuando se haga `npm install` coger todas esas dependencias e instalarlas en el proyecto.
+
+**Configuración de public**
+
+En esta carpeta [public](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/public) se localizan los [assets](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/public/assets/js) que se componen del archivo `script.js` que contiene los `eventListeners` del login y el registro para que cada vez que se pulse en un botón diferente se cambie de vista a la de login o a la de registro.
+
+También contiene la carpeta [css](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/public/css) que tiene los dos archivos `css` usados para la página de registro y login y la de `CRUD de tareas`.
+
+Aparte tiene también la página por defecto de error 404 en caso de que no se encuentre la ruta especificada en el buscador y la página de registro y login junto con los enlaces a los enrutadores de los endpoints del proyecto en ´Spring Boot´.
+
+**Configuración de src**
+
+Dentro de esta carpeta [src](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/src) se encuentran las [views](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/src/views) con todas las plantillas de `Pug` referidas a las tareas.
+
+1. `(actualiza.pug)` Para el modificado de las tareas.
+2. `(lista.pug)` Para el listado y creación de las tareas.
+3. `(listausers.pug)` Para el listado de usuarios creados.
+
+Dentro de esta carpeta también encontramos el archivo `app.js` que contiene todo el código referido a la conexión del `Axios`, el middleware y las relaciones con el back de `Spring Boot`.
+
+Se compone de gets, put, delete y posts  que se forman de llamadas al `Axios` que comunican con `Spring Boot` a parte de la definición de los parámetros que se van a utilizar en los diferentes `endpoints`. Ya sea por Objetos con diferentes atributos específicos para cada `endpoint`.
+
+Los métodos utilizados son:
+
+* `/crear`
+* `/lista`
+* `/delete`
+* `/modificar`
+* `/update`
+* `/registrousuario`
+* `/listausuario`
+* `/login`
+
+**Configuración base del microservicio**
+
+Se define en el `.gitignore` todos aquellos archivos que no vayan a subirse al repositorio de GitHub y en él se encuentra el node_modules para que cada vez que subamos una versión no se estén copiando y subiendo para que no ocupe espacio en el [Repositorio de GitHub](https://github.com/marumu83/gestionDeTareas) ya que son demasiados.
+
+También se define un `Dockerfile` para poder dockerizar el microservicio y que el `docker-compose.yml` del proyecto pueda reconocerlo para lanzarlo en local más tarde.
+
+Por último, en los `package-lock.json` se definen todas las dependencias que contiene el proyecto y en el `package.json` se define las dependencias usadas por el proyecto.
+
+
+***
+
+## 
 
