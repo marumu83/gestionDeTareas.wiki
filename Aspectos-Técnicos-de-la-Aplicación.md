@@ -254,7 +254,7 @@ Se encuentran las configuraciones necesarias para el correcto funcionamiento del
 
 
 * `Spring cloud starter netflix eureka server`
-  * `Spring boot security core`
-  * `Spring boot configuration processor`
-  * `Lombok`
-  * `Spring boot devtools`
+* `Spring boot security core`
+* `Spring boot configuration processor`
+* `Lombok`
+* `Spring boot devtools`
