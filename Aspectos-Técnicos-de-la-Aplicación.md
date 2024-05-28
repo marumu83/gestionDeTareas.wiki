@@ -1,8 +1,8 @@
 # 1º-Arquitectura
 
-##-Microservicios
+## -Microservicios
 
-###-Node.js
+### -Node.js
 
 * Componente: tareasNode
 * Descripción: Se compone de todo el Front visible para el usuario y Middleware de conexión entre el Back de Spring Boot y el Front.
