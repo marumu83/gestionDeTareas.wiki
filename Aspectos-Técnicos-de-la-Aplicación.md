@@ -74,7 +74,7 @@ Por último, en los `package-lock.json` se definen todas las dependencias que co
 
 ***
 
-## -Api-Gateway
+### -Api-Gateway
 
 * Componente: api-gateway
 * Descripción: es el encargado de redistribuir las peticiones directamente a los microservicios convenientes.
@@ -90,7 +90,7 @@ Por último, en los `package-lock.json` se definen todas las dependencias que co
 
 Microservicio que requiere de un servidor Mysql 5, crea una base de datos llamada tareasdb para la persistencia de los datos generados desde la aplicación.
 
-##  -Usuarios Service
+### -Usuarios Service
 
 * Componente: usuarios-service
 * Descripción: Microservicio con doble propósito, la gestión del crud de usuarios y el login en la aplicación.
@@ -163,7 +163,7 @@ HttpSecutiryConfig establece el nivel de seguridad para los entry point de la ca
 Alberga también una clase que devuelve un objeto de la clase modelmapper para el mapeado automático de los distintos objetos de datos entre clases.
 
 
-## -Tareas Microservice
+### -Tareas Microservice
 
 * Componente: tareas-service
 * Descripción: Microservicio encargado de gestionar el crud de la entidad tareas
