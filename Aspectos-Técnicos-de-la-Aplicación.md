@@ -1,4 +1,4 @@
-La aplicación se desarrolla con una arquitectura de tres capas, a nivel de backend, se crea mediante Spring boot las capas de persistencia, servicios y presentación, para unir el backend con el front se hace uso de una api gateway dando así modularidad e independencia a los componentes, el front end es desarrollado en Nodejs y Html, a su vez la aplicación se divide en microservicios que son detallados a continuación. 
+La aplicación se desarrolla con una arquitectura de tres capas, a nivel de backend, se crea mediante Spring boot las capas de persistencia, servicios y presentación, para unir el backend con el front se hace uso de una api gateway dando así modularidad e independencia a los componentes, el front end es desarrollado en Nodejs y HTML, a su vez la aplicación se divide en microservicios que son detallados a continuación. 
 # 1º-Arquitectura
 
 ***
@@ -17,6 +17,7 @@ La aplicación se desarrolla con una arquitectura de tres capas, a nivel de back
   * `Dotenv v.16.4.5`
   * `Express v.4.19.2`
   * `Pug v.3.0.2`
+
 
 **Configuración de node_modules**
 
@@ -85,6 +86,24 @@ Por último, en los `package-lock.json` se definen todas las dependencias que co
   * `Project Lombok`
   * `Spring Boot Starter Test`
   * `Spring Cloud Starter Netflix Eureka Client`
+  * `Jjwt Api`
+  * `Jjwt Impl`
+  * `Jjwt Jackson`
+
+
+**Configuración de `application.properties`**
+
+En este archivo radican todas las propiedades del microservicio. Se definen diferentes parámetros para que se puedan comunicar los diferentes componentes del proyecto en sí:
+* Se configura el puerto por el que va a escuchar el `api-gateway` en este caso por el 8084.
+* También se indica la URL por defecto por la que se va a conectar al microservicio de Eureka.
+* Por último se definen los 3 enrutados hacia los microservicios de tareas, registro y autorización del login.
+
+Ya habiéndole indicado a api-gateway los enrutados, una vez en ejecución los microservicios, en el momento que se haga una petición a un puerto en específico, el micro se encargará de enrutarlo directamente a tareas o usuarios y estos a su vez le referirán directamente al endpoint necesario.
+
+**Configuración del resto del microservicio**
+
+Se crea un archivo `Dockerfile` para el posterior procesado por el `docker-compose.yml`, pero para ello antes se hace `mvn clean` y `mvn install` para que se cree el archivo `api-gateway-0.0.1-SNAPSHOT.jar`, necesario para poder subir el micro a local.
+No necesita nada más que configurar el `pom.xml` para que se reconozca como hijo del servicio padre que es el proyecto en sí.
 
 ### -Mysql
 
