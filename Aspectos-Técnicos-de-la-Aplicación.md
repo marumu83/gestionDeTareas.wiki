@@ -278,6 +278,22 @@ En la raiz de cada microservicio se encuentra un archivo dokerfile que tiene la 
 
 `ENTRYPOINT ["java", "-jar", "discovery-server.jar"]` indica el punto de entrada, y lo que tiene que ser ejecutado cuando es montada la imagen.
 
-desde la terminal, habiéndose ubicado en cada uno de los directorios raíz de cada microservicio, hay que ejecutar `docker build -t {nombre de la imagen} .` de esta manera se crean las imagenes en local, el siguien paso es ejecutarlas desde un dockercompose.
+desde la terminal, habiéndose ubicado en cada uno de los directorios raíz de cada microservicio, hay que ejecutar `docker build -t {nombre de la imagen} .` de esta manera se crean las imágenes en local, el siguiente paso es ejecutarlas desde un dockercompose.
 
+## Docker-Compose
+
+
+`version: '4'`
+`services:`
+  `discovery-server:`
+    `container_name: discovery-server`
+    `build: ./discovery-server`
+    `image: discovery-server`
+    `ports:
+      - 8761:8761`
+    `networks:
+      - generics`
+`networks:
+  generics:
+    driver: bridge`
  
