@@ -262,7 +262,7 @@ Se encuentran las configuraciones necesarias para el correcto funcionamiento del
   * `Lombok`
   * `Spring boot devtools`
 
-<img width="930" alt="eureka" src="https://github.com/marumu83/gestionDeTareas/assets/168754656/aa3395d2-b572-42dd-ac67-7225950a1127">
+<img width="932" alt="eureka" src="https://github.com/marumu83/gestionDeTareas/assets/168754656/afd47c63-3aff-4100-bc4e-82f2c1bde226">
 
 ### Despliegue en local
 
