@@ -34,6 +34,7 @@ Aparte tiene también la página por defecto de error 404 en caso de que no se e
 Dentro de esta carpeta [src](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/src) se encuentran las [views](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/src/views) con todas las plantillas de `Pug` referidas a las tareas.
 
 1. `(actualiza.pug)` Para el modificado de las tareas.
+<img width="340" alt="modificación" src="https://github.com/marumu83/gestionDeTareas/assets/168754656/d9e8be13-ebbf-472c-9899-bf01c4376bd9">
 
 2. `(lista.pug)` Para el listado y creación de las tareas.
 
