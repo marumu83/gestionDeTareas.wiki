@@ -88,7 +88,11 @@ Por último, en los `package-lock.json` se definen todas las dependencias que co
 
 ### Mysql
 
-* Microservicio que requiere de un servidor Mysql 5, crea una base de datos llamada tareasdb para la persistencia de los datos generados desde la aplicación.
+Microservicio que requiere de un servidor Mysql 5, crea una base de datos llamada tareasdb para la persistencia de los datos generados desde la aplicación.
+
+###  Usuarios Service
+
+
 
 
 
