@@ -18,6 +18,6 @@
   * Pug v.3.0.2
 
 **Configuración de node_modules**
-[Link Text]()
+[Link Text](https://github.com/marumu83/gestionDeTareas/tree/developer/tareasNode/node_modules)
 
 
