@@ -92,6 +92,26 @@ Microservicio que requiere de un servidor Mysql 5, crea una base de datos llamad
 
 ###  Usuarios Service
 
+* Componente: usuarios-service
+* Descripción: Microservicio con doble propósito, la gestión del crud de usuarios y el login en la aplicación.
+
+* Dependencias:
+
+  * `Spring boot starter data jpa.`
+  * `Spring cloud starter netflix eureka client`
+  * `Spring boot starter web`
+  * `Spring boot security core`
+  * `Spring security config`
+  * `Spring security web`
+  * `Jakarta validation api`
+  * `Jjwt api`
+  * `Jjwt impl`
+  * `Jjwt jackson`
+  * `Spring boot configuration processor`
+  * `Lombok`
+  * `ModelMapper`
+
+
 
 
 
