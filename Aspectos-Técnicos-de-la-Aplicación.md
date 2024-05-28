@@ -256,3 +256,22 @@ Se encuentran las configuraciones necesarias para el correcto funcionamiento del
   * `Spring boot configuration processor`
   * `Lombok`
   * `Spring boot devtools`
+
+
+
+
+
+- Requisitos del Sistema
+Java: Se requiere Java 17 o superior.
+Maven: Se requiere Apache Maven 3.9.6 o superior para la gestión de dependencias y la compilación del proyecto.
+MySQL: Se necesita un servidor de base de datos MySQL para el almacenamiento de datos, pudiendo ser en local o en remoto según configuración.
+Navegador web: Se requiere navegador web para el acceso a la url del proyecto.
+
+
+- Despliegue en local
+
+En la raiz de cada microservicio se encuentra un archivo dokerfile que tiene la configuración necesaria para crear una imagen y lanzarlo en un contenedor docker el archivo tiene la siguiente estructura:
+
+`FROM openjdk:17-jdk-alpine`
+`COPY target/discovery-server-0.0.1-SNAPSHOT.jar discovery-server.jar`
+`ENTRYPOINT ["java", "-jar", "discovery-server.jar"]`
