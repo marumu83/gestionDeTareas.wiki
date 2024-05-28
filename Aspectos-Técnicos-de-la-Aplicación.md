@@ -310,6 +310,8 @@ Esta estructura se repite por cada uno de los servicios creados
 ## Ejecución de docker compose
 
 Desde la terminal, habiéndose ubicado en la raíz del proyecto completo, se ejecuta: `docker compose up -d` desde ese momento dependiendo de la maquina en la que se ejecute, habrá que esperar un determinado tiempo para que todo esté activo.
+![Captura](https://github.com/marumu83/gestionDeTareas/assets/158266728/fc5fe124-9f35-4e6c-b39f-3bc2b0b1aafd)
+
 
 ##  - Requisitos del Sistema
 
